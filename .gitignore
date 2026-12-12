@@ -1,0 +1,21 @@
+# Keil generated files
+*.o
+*.d
+*.crf
+*.axf
+*.lnp
+*.plg
+*.tra
+*.lst
+
+# Keil user settings
+*.uvgui*
+*.uvopt
+
+# Backup files
+*.bak
+proj_before_rename.uvproj
+
+# Windows files
+Thumbs.db
+Desktop.ini
